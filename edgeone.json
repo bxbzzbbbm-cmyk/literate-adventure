@@ -1,0 +1,11 @@
+{
+  "installCommand": "npm install @whiskeysockets/baileys pino",
+  "buildCommand": "node index.js",
+  "nodeVersion": "18",
+  "cloudFunctions": {
+    "nodejs": {
+      "handler": "index.js",
+      "runtime": "nodejs18"
+    }
+  }
+}
